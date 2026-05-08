@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react';
 import axios from 'axios';
-import './app.css';
+import '../src/App.css';
 
 function App() {
 
@@ -11,7 +11,7 @@ function App() {
 
     const [editando, setEditando] = useState(null);
 
-    const API = 'http://localhost:3000/api/notes';
+    const API = 'https://aula09dw.onrender.com/api/notes';
 
     // =========================
     // LISTAR NOTAS
